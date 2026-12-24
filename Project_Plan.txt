@@ -1,0 +1,16 @@
+PMO Project Plan
+
+Student Name: BHOSALE NAMRATA NAVNATH
+Student ID: 2023wd86755
+
+Phase 1: Planning
+Week 1-2
+
+Phase 2: Execution
+Week 3-6
+
+Phase 3: Testing
+Week 7
+
+Phase 4: Deployment
+Week 8
